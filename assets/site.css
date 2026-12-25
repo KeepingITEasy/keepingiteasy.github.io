@@ -15,3 +15,15 @@ ul.cols{columns:2;padding-left:20px}
 .note{border-left:4px solid var(--brand);padding:8px 14px;background:var(--card);border-radius:6px}
 footer{margin-top:48px;color:var(--muted);font-size:.9rem}
 nav{font-size:.95rem;margin-bottom:24px}
+/* help pages */
+main.help{max-width:1040px}
+.helpgrid{display:grid;grid-template-columns:210px 1fr;gap:36px;align-items:start}
+.side{position:sticky;top:20px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 0}
+.side ul{list-style:none;margin:0;padding:0}
+.side a{display:block;padding:6px 16px;text-decoration:none}
+.side a[aria-current]{font-weight:700;border-left:3px solid var(--brand);padding-left:13px}
+article h1{margin-bottom:12px}
+article li{margin:6px 0}
+ul.toc li{margin:10px 0}
+kbd{font:.85em ui-monospace,monospace;padding:1px 5px;border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;background:var(--card)}
+@media (max-width:760px){.helpgrid{grid-template-columns:1fr;gap:16px}.side{position:static}}

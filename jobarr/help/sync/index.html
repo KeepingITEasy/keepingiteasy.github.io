@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Backups and your devices · Jobarr help</title>
+<link rel="icon" href="../../../assets/jobarr.png">
+<link rel="stylesheet" href="../../../assets/site.css">
+</head>
+<body>
+<main class="help">
+<nav><a href="../../../">Keeping IT Easy</a> › <a href="../../">Jobarr</a> › <a href="../">Help</a></nav>
+<div class="helpgrid">
+<aside class="side"><ul><li><a href="../">Start here</a></li><li><a href="../getting-started/">Getting started</a></li><li><a href="../filling/">Filling an application</a></li><li><a href="../teaching/">Teaching Jobarr</a></li><li><a href="../finding-jobs/">Finding jobs</a></li><li><a href="../ai/">AI answers</a></li><li><a href="../sync/" aria-current=page>Backups and your devices</a></li><li><a href="../troubleshooting/">Troubleshooting</a></li></ul></aside>
+<article>
+<h1>Backups and your devices</h1>
+<p>Everything you enter is always kept on the device you entered it on, so Jobarr works with none of these. Turn on any of them under My details &gt; Storage to keep a copy elsewhere and share it with your other devices. You can use more than one.</p>
+<h2>Your own Jobarr server</h2>
+<p>One live copy shared by every browser, Mac and phone you connect. A change reaches the server seconds later, and changes from your other devices arrive within 5 minutes and whenever you open Jobarr.</p>
+<ol>
+<li>You need a computer or rented server with Docker and an HTTPS reverse proxy.</li>
+<li>Under My details &gt; Storage &gt; <strong>How to set up your own Jobarr server</strong>, save the two server files and the compose file, and follow the steps there.</li>
+<li>Open your server's address, sign in with your admin token, and add one device for each browser, Mac and phone. Each token is shown once.</li>
+<li>On each device, paste the server address and that device's token, and press <strong>Connect</strong>.</li>
+</ol>
+<p>Optional: put your Adzuna, Jooble and USAJobs keys on the server and every device's Find jobs uses them. To update the server, save the files from a newer Jobarr over the old ones and restart the container.</p>
+<h2>Google Drive, OneDrive or Dropbox</h2>
+<p>An hourly copy in "App Backups/Jobarr", the newest 11 kept. A new device puts the newest copy back by itself. Each needs a free app ID you make once; the steps are on the Storage page. The copy includes your AI keys as they are, so anyone who can open that storage can read them.</p>
+<h2>1Password</h2>
+<p>Items tagged Jobarr in your own 1Password. This needs the Jobarr Mac app and, in 1Password, Settings &gt; Developer &gt; "Integrate with 1Password CLI". Android apps can't read 1Password, so phones get changes through your server or a cloud backup.</p>
+<h2>A file</h2>
+<p>My details &gt; More &gt; <strong>Back up to a file</strong>, then <strong>Restore from a file</strong> on any device.</p>
+</article>
+</div>
+<footer>© 2026 Keeping IT Easy, LLC. <a href="../../privacy/">Privacy policy</a></footer>
+</main>
+</body>
+</html>
